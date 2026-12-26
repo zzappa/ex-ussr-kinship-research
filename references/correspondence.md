@@ -81,6 +81,24 @@ For a ЦАНО birth, marriage or death inquiry, `assets/cano-vital-record-reque
 
 Before a paid order, consider relevant catalogs, indexes and lawfully available copies, including local volunteer indexes where useful to refine the inquiry or avoid unnecessary expense. Choose by research value under `source-strategy.md`. Exhausting online sources is unnecessary (`government-portals.md`).
 
+### Russian repression files
+
+**Electronic submission.** Use only the receiving authority’s official website or the government portal it directs you to, not ordinary email. For МВД России, open «Приём обращений» on the ministry’s or territorial office’s official website and sign in with a **verified Госуслуги (ЕСИА) account**. The [МВД instructions](https://www.mvdmedia.ru/news/official/mvd-rossii-informiruet-ob-utverzhdenii-osobogo-poryadka-napravleniya-elektronnykh-obrashcheniy/) also require a reply address in a Russian national domain. That address is for replies, not submission.
+
+Use these as separate drafts. Replace brackets, remove alternatives that do not apply and follow the custodian’s current identification requirements. See [the access procedure](russia-records-access.md#requesting-an-investigative-file) before claiming eligibility.
+
+**Locate the file and establish review status.** Include known name variants and a dated event. If the archive is known, give its reference.
+
+> Прошу сообщить, хранится ли у вас архивное уголовное дело в отношении [ФИО, варианты написания, год и место рождения]. Известные сведения: [место и дата ареста, орган, номер дела]. Если дело передано, прошу указать, куда и когда, и сообщить известные архивные шифры. Если имеются сведения о пересмотре дела, прошу указать орган, дату и результат пересмотра в отношении этого лица.
+
+**Request specific material.** State the applicant’s actual relationship or other basis. Keep only the documents and access options needed.
+
+> Прошу разъяснить порядок ознакомления с делом [шифр] в отношении [ФИО]. Основание обращения: [указать]. Прошу сообщить, можно ли ознакомиться с делом в читальном зале и разрешена ли самостоятельная фотосъёмка. Если сохранились анкета арестованного и фотография, прошу предоставить копии листов со сведениями о составе семьи и обеих сторон фотографии. Прошу заранее сообщить о возможных расходах.
+
+**Clarify a refusal.** Quote the reply reference and identify the unanswered part of the request.
+
+> В ответе от [дата] № [номер] указано: «[точная формулировка]». Прошу уточнить, касается ли ограничение ознакомления с делом, самостоятельной съёмки или выдачи копий, на какие документы оно распространяется и каково его правовое основание. Можно ли предоставить доступные листы, копии с изъятием закрытых сведений либо архивную справку о [конкретный факт]?
+
 ### Continuing the search
 
 If a negative reply’s coverage is unclear, clarify through the authorized channel. For conclusion limits see “Negative findings” in `evidence-protocol.md`. For next checks use `field-lessons.md` §8 and `source-strategy.md` §2. For namesakes see “Identity resolution” in `evidence-protocol.md`, and for variants and double surnames see `ex-ussr-locale-guide.md` §3.
